@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+data/app.db
+data/uploads/
+data/cart_queries.xlsx
+data/escalations_log.xlsx
+logs/
+*.log
+data/chat_log.xlsx
+data/support_callbacks.xlsx
+*.pyc
+.pytest_cache/
